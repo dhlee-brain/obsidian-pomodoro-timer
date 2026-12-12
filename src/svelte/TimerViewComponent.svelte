@@ -91,8 +91,8 @@ const toggleExtra = (value: 'settings' | 'tasks') => {
                 </g>
             </svg>
             <div class="record-group">
-                일어나기
                 <input type="checkbox" />
+                <span>일어나기</span>
             </div>
         </div>
         <div class="btn-group">
@@ -317,11 +317,12 @@ const toggleExtra = (value: 'settings' | 'tasks') => {
     display: flex;
     align-items: center;
     position: absolute;
-    line-height: 1;
-    bottom: 0px;
-    right: 0px;
+    line-height: 13px;
+    top: 5px;
+    left: calc(100% + 20px);
     color: var(--pomodoro-timer-text-color);
-    gap: 8px;
-    font-size: 12px;
+    gap: 2px;
+    font-size: 13px;
+    white-space: nowrap;
 }
 </style>
